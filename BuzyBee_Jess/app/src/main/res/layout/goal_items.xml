@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvGoalCategory"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Category Name"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/imageLimitedExceeded"
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:visibility="gone"
+            android:src="@drawable/stop_bee"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvGoalLimit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Limit Amount"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvGoalEndDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="End Date"
+        android:textSize="16sp" />
+
+    <ProgressBar
+        android:id="@+id/progressBarGoal"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_marginTop="8dp"
+        android:progress="0"
+        android:max="100"
+        android:progressTint="#FB9B0D" />
+
+    <TextView
+        android:id="@+id/tvGoalProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Progress: R0.00 / R0.00" />
+
+    <TextView
+        android:id="@+id/tvLimitExceeded"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buzy exceeding the Limit!"
+        android:visibility="gone"
+        android:textStyle="bold"
+        android:textColor="#820c04"
+        android:gravity="end"/>
+
+</LinearLayout>

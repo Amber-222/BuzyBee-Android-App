@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/nav_add_expense"
+        android:title="Add Expense" />
+    <item
+        android:id="@+id/nav_expense_history"
+        android:title="Expense History" />
+    <item
+        android:id="@+id/nav_categories"
+        android:title="Categories" />
+    <item
+        android:id="@+id/nav_goals"
+        android:title="Goals" />
+    <item
+        android:id="@+id/nav_achievements"
+        android:title="Achievements" />
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings" />
+    <item
+        android:id="@+id/space1"
+        android:title=" " />
+    <item
+        android:id="@+id/space2"
+        android:title=" " />
+    <item
+        android:id="@+id/space3"
+        android:title=" " />
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/logout"
+        android:title="Logout" />
+</menu>
+<!--
+    - https://www.youtube.com/watch?v=FbULaP71hXU
+    - https://www.youtube.com/watch?v=l-jdSOUpSIA
+    - https://www.geeksforgeeks.org/navigation-drawer-in-android/ -->

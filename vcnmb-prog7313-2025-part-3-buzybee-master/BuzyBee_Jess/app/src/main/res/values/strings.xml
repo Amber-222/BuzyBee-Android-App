@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Buzy Bee</string>
+    <string name="select">Select Item</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="cover">Cover</string>
+    <string name="title_place_holder">title_place_holder</string>
+    <string name="author_placeholder">Author PlaceHolder</string>
+    <string name="description_placeholder">description_placeholder</string>
+</resources>
+
+    <!--
+        - https://www.youtube.com/watch?v=FbULaP71hXU
+        - https://www.youtube.com/watch?v=l-jdSOUpSIA
+        - https://www.geeksforgeeks.org/navigation-drawer-in-android/ -->

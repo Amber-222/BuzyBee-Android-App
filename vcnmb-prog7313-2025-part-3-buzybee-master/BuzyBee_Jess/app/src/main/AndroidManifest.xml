@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- https://developer.android.com/media/camera/camera-deprecated/camera-api -->
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BuzyBee_Jess"
+        tools:targetApi="31">
+        <activity
+            android:name=".expense_details"
+            android:exported="false" />
+        <!-- //https://developer.android.com/media/camera/camera-deprecated/photobasics -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".register"
+            android:exported="false" />
+        <activity
+            android:name=".login"
+            android:exported="false" />
+        <activity
+            android:name=".dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".achievements"
+            android:exported="false" />
+        <activity
+            android:name=".achievement_description"
+            android:exported="false" />
+        <activity
+            android:name=".category_create"
+            android:exported="false" />
+        <activity
+            android:name=".category_management"
+            android:exported="false" />
+        <activity
+            android:name=".expense_history"
+            android:exported="false" />
+        <activity
+            android:name=".expenses_mainscreen"
+            android:exported="false" />
+        <activity
+            android:name=".goal_create"
+            android:exported="false" />
+        <activity
+            android:name=".goal_mainscreen"
+            android:exported="false" />
+        <activity
+            android:name=".intro_screen_four"
+            android:exported="false" />
+        <activity
+            android:name=".intro_screen_one"
+            android:exported="false" />
+        <activity
+            android:name=".intro_screen_three"
+            android:exported="false" />
+        <activity
+            android:name=".intro_screen_two"
+            android:exported="false" />
+        <activity
+            android:name=".resetpassword_main"
+            android:exported="false" />
+        <activity
+            android:name=".Settings"
+            android:exported="false" />
+        <activity
+            android:name=".summary_list"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
